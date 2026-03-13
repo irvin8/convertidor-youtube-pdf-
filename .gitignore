@@ -1,0 +1,42 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Descargas
+downloads/
+*.mp3
+*.mp4
+*.m4a
+*.webm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Configuración local
+.env
+config.local.py
+
+# Distribución
+dist/
+build/
+*.egg-info/

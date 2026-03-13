@@ -1,0 +1,6 @@
+{
+  "appId": "com.convertidor.profesional",
+  "appName": "Convertidor Profesional",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

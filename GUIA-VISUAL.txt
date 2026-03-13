@@ -1,0 +1,148 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║          🎵 CONVERTIDOR DE YOUTUBE - GUÍA RÁPIDA 🎥                 ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📋 PASOS RÁPIDOS (5 MINUTOS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ PASO 1: Extraer el proyecto                                        │
+└─────────────────────────────────────────────────────────────────────┘
+
+   📦 Descomprime: youtube-converter.zip
+   📂 Ubicación: Donde prefieras (ej: Documentos)
+
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ PASO 2: Instalar Python (si no lo tienes)                          │
+└─────────────────────────────────────────────────────────────────────┘
+
+   🌐 Descarga: https://www.python.org/downloads/
+   ⚠️  IMPORTANTE: Marca ✅ "Add Python to PATH"
+   
+   Verificar:
+   > python --version
+
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ PASO 3: Instalar FFmpeg (OBLIGATORIO)                              │
+└─────────────────────────────────────────────────────────────────────┘
+
+   🪟 Windows (PowerShell como Administrador):
+   > choco install ffmpeg
+   
+   🍎 macOS:
+   > brew install ffmpeg
+   
+   🐧 Linux:
+   > sudo apt install ffmpeg
+   
+   Verificar:
+   > ffmpeg -version
+
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ PASO 4: Instalar dependencias del proyecto                         │
+└─────────────────────────────────────────────────────────────────────┘
+
+   🪟 Windows:
+      → Doble clic en: install.bat
+   
+   🍎 macOS / 🐧 Linux:
+      > cd youtube-converter
+      > chmod +x install.sh
+      > ./install.sh
+
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ PASO 5: Iniciar el servidor                                        │
+└─────────────────────────────────────────────────────────────────────┘
+
+   🪟 Windows:
+      → Doble clic en: start.bat
+   
+   🍎 macOS / 🐧 Linux:
+      > ./start.sh
+   
+   ✅ Verás: "🚀 Servidor iniciado en http://localhost:5000"
+
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ PASO 6: Usar la aplicación                                         │
+└─────────────────────────────────────────────────────────────────────┘
+
+   1. Abre tu navegador
+   2. Ve a: http://localhost:5000
+   3. Pega URL de YouTube
+   4. Selecciona formato (MP3, MP4, M4A, WebM)
+   5. Haz clic en "Descargar"
+   6. ¡Disfruta! 🎉
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🎯 FORMATOS DISPONIBLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   🎵 MP3    → Solo audio (ideal para música)
+   🎥 MP4    → Video + audio (HD, Full HD)
+   🎧 M4A    → Audio AAC de alta calidad
+   📹 WebM   → Video formato web
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🔧 SOLUCIÓN RÁPIDA DE PROBLEMAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ❌ "Python no se reconoce"
+      → Instala Python con "Add to PATH" marcado
+      → Reinicia la terminal
+
+   ❌ "FFmpeg not found"
+      → Instala FFmpeg (ver PASO 3)
+      → Reinicia la terminal
+
+   ❌ "Puerto 5000 ya está en uso"
+      → Cierra otras aplicaciones en el puerto 5000
+
+   ❌ "Error al procesar el video"
+      → Verifica que la URL sea válida
+      → Algunos videos están restringidos
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📚 DOCUMENTACIÓN COMPLETA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   📖 README.md            → Documentación completa y detallada
+   🚀 INICIO-RAPIDO.md     → Guía de inicio rápido
+   📋 PASOS-EJECUCION.md   → Guía paso a paso (MÁS DETALLADA)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ⚠️  NOTAS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   🔒 Respeta los derechos de autor
+   🕐 Los archivos se eliminan automáticamente después de 2 horas
+   💾 Asegúrate de tener suficiente espacio en disco
+   🌐 Necesitas conexión a internet para descargar
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🎉 ¡LISTO PARA COMENZAR!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   Para detener el servidor:
+   → Presiona Ctrl + C en la terminal
+
+   Disfruta convirtiendo tus videos favoritos! 🎵🎥✨
+
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  📁 Archivo ZIP: youtube-converter.zip                              ║
+║  📍 Ubicación: C:\Users\IRVIN\                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
